@@ -47,7 +47,7 @@ instead of guessing.
    slug) for `organisation/name` and `legal/mainCopyrightOwner`.
 3. **Write the file** following the conventions below.
 4. **Validate** with don-checker:
-   `npx @developer-overheid-nl/don-checker@latest validate --standard publiccode --input ./publiccode.yml`
+   `npx --yes @developer-overheid-nl/don-checker@latest validate --standard publiccode --input ./publiccode.yml`
    — and cross-check with the reference parser when available. More
    options in `reference/validation.md`. Fix all errors; report warnings
    honestly to the user.
