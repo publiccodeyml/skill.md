@@ -30,7 +30,7 @@ Use the component documented at
 No toolchain needed — just Node for npx:
 
 ```bash
-npx @developer-overheid-nl/don-checker@1.4.0 validate --standard publiccode --input ./publiccode.yml
+npx --yes @developer-overheid-nl/don-checker@latest validate --standard publiccode --input ./publiccode.yml
 ```
 
 don-checker detects the `publiccode.yml` format by **filename**, so validate
